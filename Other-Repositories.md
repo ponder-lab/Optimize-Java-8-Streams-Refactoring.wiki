@@ -1,0 +1,5 @@
+- [Evaluation results](https://github.com/ponder-lab/Stream-Performance-Evaluation)
+- [Studied subjects](https://github.com/ponder-lab/Java-Subjects)
+- [Research paper sources](https://github.com/ponder-lab/Stream-Performance-Refactoring-Paper)
+- [Motivating example](https://github.com/ponder-lab/StreamMotivatingExample)
+- [Annotations library](https://github.com/ponder-lab/edu.cuny.hunter.streamrefactoring.annotations)
