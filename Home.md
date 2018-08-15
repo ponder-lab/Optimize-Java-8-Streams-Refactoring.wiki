@@ -1,1 +1,3 @@
-Welcome to the Java-8-Stream-Refactoring wiki!
+Welcome to the our wiki! Here, you may find information on:
+
+- [[Other repositories]]
