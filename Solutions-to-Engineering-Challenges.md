@@ -24,3 +24,26 @@ In our [SCAM 2018] [engineering paper], we highlighted several engineering chall
 - https://github.com/tech-srl/safe/commit/e63ec6d0554c740dabb27d2453fa6e6dc6c85f2a
 - https://github.com/tech-srl/safe/commit/016461e1fc21c7f09a99bd7b01f37c33a1236726
 - https://github.com/wala/WALA/commit/d24519e97497e24fe8e4495331a649343905694b
+
+## Entry Points
+
+### Manually Specifying Entry Points
+
+#### Specifying Entry Points in a File
+- https://github.com/ponder-lab/Optimize-Java-8-Streams-Refactoring/blob/d4e6030a9ae98b914bb19e573dc999ef92315175/edu.cuny.hunter.streamrefactoring.core/src/edu/cuny/hunter/streamrefactoring/core/analysis/StreamAnalyzer.java#L58
+- https://github.com/ponder-lab/Optimize-Java-8-Streams-Refactoring/blob/d4e6030a9ae98b914bb19e573dc999ef92315175/edu.cuny.hunter.streamrefactoring.core/src/edu/cuny/hunter/streamrefactoring/core/analysis/StreamAnalyzer.java#L92-L115
+- https://github.com/ponder-lab/Optimize-Java-8-Streams-Refactoring/blob/d4e6030a9ae98b914bb19e573dc999ef92315175/edu.cuny.hunter.streamrefactoring.core/src/edu/cuny/hunter/streamrefactoring/core/analysis/StreamAnalyzer.java#L339-L348
+
+#### Specifying Entry Points Using Annotations
+- https://github.com/ponder-lab/Optimize-Java-8-Streams-Refactoring/blob/d4e6030a9ae98b914bb19e573dc999ef92315175/edu.cuny.hunter.streamrefactoring.core/src/edu/cuny/hunter/streamrefactoring/core/analysis/StreamAnalyzer.java#L350-L352
+- https://github.com/ponder-lab/Optimize-Java-8-Streams-Refactoring/blob/d4e6030a9ae98b914bb19e573dc999ef92315175/edu.cuny.hunter.streamrefactoring.core/src/edu/cuny/hunter/streamrefactoring/core/analysis/Util.java#L122
+- https://github.com/ponder-lab/Optimize-Java-8-Streams-Refactoring/blob/d4e6030a9ae98b914bb19e573dc999ef92315175/edu.cuny.hunter.streamrefactoring.core/src/edu/cuny/hunter/streamrefactoring/core/analysis/Util.java#L658-L663
+- https://github.com/ponder-lab/Optimize-Java-8-Streams-Refactoring/blob/d4e6030a9ae98b914bb19e573dc999ef92315175/edu.cuny.hunter.streamrefactoring.core/src/edu/cuny/hunter/streamrefactoring/core/analysis/Util.java#L190-L239
+
+## Automatically Discovering Entry Points
+- https://github.com/ponder-lab/Optimize-Java-8-Streams-Refactoring/blob/d4e6030a9ae98b914bb19e573dc999ef92315175/edu.cuny.hunter.streamrefactoring.core/src/edu/cuny/hunter/streamrefactoring/core/analysis/StreamAnalyzer.java#L354-L385
+
+## Evaluation
+
+### Processing More Data in a Performance Microbenchmark
+- https://github.com/numenta/htm.java/pull/539#issue-176637754
